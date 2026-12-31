@@ -59,3 +59,4 @@ class MyFrame implements ActionListener {
         }
     }
 }
+// add this class to main function
